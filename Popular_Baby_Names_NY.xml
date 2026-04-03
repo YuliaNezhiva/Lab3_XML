@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<response>
+    <row>
+        <row>
+            <brth_yr>2023</brth_yr>
+            <gndr>FEMALE</gndr>
+            <ethcty>ASIAN AND PACIFIC ISLANDER</ethcty>
+            <nm>CHLOE</nm>
+            <cnt>132</cnt>
+            <rnk>1</rnk>
+        </row>
+        <row>
+            <brth_yr>2023</brth_yr>
+            <gndr>FEMALE</gndr>
+            <ethcty>HISPANIC</ethcty>
+            <nm>ISABELLA</nm>
+            <cnt>226</cnt>
+            <rnk>1</rnk>
+        </row>
+        <row>
+            <brth_yr>2023</brth_yr>
+            <gndr>MALE</gndr>
+            <ethcty>WHITE NON HISPANIC</ethcty>
+            <nm>DAVID</nm>
+            <cnt>248</cnt>
+            <rnk>2</rnk>
+        </row>
+    </row>
+</response>
